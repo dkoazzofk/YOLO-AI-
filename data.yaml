@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 11
+names: ['Ball-badminton', 'Baseball-ball', 'Baseball-bat', 'Basketball', 'Football', 'Hockey-ball', 'Hockey-stick', 'Tennis-Racket', 'Tennis-ball', 'Throwball', 'Volleyball']
+
+roboflow:
+  workspace: sneha-singh-m
+  project: sports-equipment-detection
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/sneha-singh-m/sports-equipment-detection/dataset/3
